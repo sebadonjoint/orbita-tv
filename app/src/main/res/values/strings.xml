@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_service_nome">ORBITA come home</string>
+    <string name="home_service_riassunto">Quando compare la home di Google, apre ORBITA</string>
+    <string name="home_service_descrizione">Quando compare la home di Google TV (tasto Home, accensione, uscita da un\'app), ORBITA apre la propria home al suo posto. Il servizio riceve solo la notizia che la home di Google è comparsa: non legge i tasti né il contenuto di nessuna app. Per tornare alla home di Google basta spegnere questo interruttore.</string>
+</resources>

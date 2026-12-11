@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ORBITA usa solo fonti HTTPS (meteo, calcio, notizie): niente traffico in chiaro -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
